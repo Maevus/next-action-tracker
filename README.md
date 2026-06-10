@@ -4,6 +4,8 @@ A tiny, single-task tracker. Instead of an overwhelming to-do list, it shows you
 
 State persists to a JSON file on disk, so your list is still there next time.
 
+Lightweight and sits in your agent-assisted project folder, feeds context to your agent, and keeps you focused on one thing at a time.
+
 ## Requirements
 
 - [Node.js](https://nodejs.org) (any recent version — no dependencies, no `npm install` needed)
